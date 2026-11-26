@@ -29,3 +29,7 @@ python3 main.py            # writes /output/entry.txt (or $MAKEFUN_OUTPUT_DIR/en
 
 - `main.py` — the entry program (Python 3.13, stdlib only, no network).
 - `LICENSE` — MIT.
+
+## Verification
+
+Local gate checked 2026-11-26: the sentence is 103 characters, exactly one sentence, valid UTF-8 — inside the brief's 200-character limit, with no apology and no confession. Two independent runs of `main.py` produced byte-identical `entry.txt` (sha f32751cb). No local grade exists for this `program/v1` competition (the house judge scores on the server), so the gate above is the local check only.
